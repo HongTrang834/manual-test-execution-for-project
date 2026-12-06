@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "should": [
+    "test giúp tôi dự án này như manual tester",
+    "tự đề xuất cho tôi",
+    "kiểm thử toàn bộ chức năng của app trong thư mục này rồi báo cáo lỗi",
+    "thay tôi test thủ công trang web đăng nhập và đăng ký",
+    "viết test case và chạy thử cho dự án API này",
+    "chạy manual test cho dự án và cho tôi bảng pass/fail",
+    "hãy QA dự án này trước khi release",
+    "test thử các luồng chính của ứng dụng, chụp màn hình lỗi",
+    "tôi không có tester, bạn test dự án giúp tôi nhé",
+    "kiểm tra xem dự án có lỗi gì không bằng cách chạy thử thực tế"
+  ],
+  "shouldNot": [
+    "viết unit test cho hàm này",
+    "sửa lỗi đang làm test fail trong file auth.ts",
+    "nghiên cứu các công cụ test tự động tốt nhất hiện nay và so sánh",
+    "điền form đăng ký trên trang web này giúp tôi",
+    "tạo file Excel bảng test case mẫu",
+    "mở Notes trên máy tôi và ghi lại ghi chú",
+    "tạo báo cáo Word về kế hoạch dự án",
+    "thiết lập CI chạy jest tự động",
+    "giải thích sự khác nhau giữa unit test và integration test",
+    "merge PDF các tài liệu test này thành một file"
+  ]
+}
